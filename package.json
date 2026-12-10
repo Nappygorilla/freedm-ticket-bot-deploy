@@ -1,0 +1,6 @@
+{
+  "name": "freedm-ticket-bot-deploy",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Deploy stub. The build command downloads the app tarball."
+}
